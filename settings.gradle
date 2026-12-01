@@ -1,0 +1,9 @@
+rootProject.name = 'ftgo-kitchen'
+include "ftgo-kitchen-service"
+include "ftgo-kitchen-service-api"
+include "ftgo-kitchen-service-contracts"
+include "ftgo-common"
+include "ftgo-common-jpa"
+include "ftgo-restaurant-service-api"
+include "ftgo-restaurant-service-api-spec"
+include "common-swagger"
